@@ -10,6 +10,7 @@ Kho lưu trữ tài liệu và bài tập thực hành lộ trình học **Machi
 | 02 | [`02-pandas/`](./02-pandas/) | `pandas` | Series, DataFrame, Data Cleaning, Data Filtering |
 | 03 | [`03-matplotlib/`](./03-matplotlib/) | `matplotlib` | Basic Plots, Customization, Chart Types |
 | 04 | [`04-scikit-learn/`](./04-scikit-learn/) | `scikit-learn` | Preprocessing, Supervised Learning, Unsupervised Learning, Model Evaluation |
+| 05 | [`05-projects/`](./05-projects/) | `numpy`, `pandas`, `matplotlib`, `scikit-learn` | Comprehensive Practice: EDA, Regression, Classification Pipelines |
 
 ```text
 machine-learning/
@@ -38,6 +39,11 @@ machine-learning/
 │   ├── 02-supervised-learning/
 │   ├── 03-unsupervised-learning/
 │   ├── 04-model-evaluation/
+│   └── README.md
+├── 05-projects/
+│   ├── 01-eda-and-visualization/
+│   ├── 02-regression-project/
+│   ├── 03-classification-project/
 │   └── README.md
 ├── .gitignore
 └── README.md
