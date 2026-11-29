@@ -1,11 +1,11 @@
 # NumPy Indexing Roadmap
 
-Tài liệu lộ trình học chi tiết dựa trên [`04-indexing.py`](file:///D:/machine-learning/01-numpy/01-fundamentals/04-indexing.py), giúp bạn đi từng bước từ cơ bản đến nâng cao và thực hành trực tiếp trên NumPy array.
+Tài liệu lộ trình học chi tiết dựa trên [`01-indexing.py`](file:///D:/machine-learning/01-numpy/02-indexing-and-slicing/01-indexing.py), giúp bạn đi từng bước từ cơ bản đến nâng cao và thực hành trực tiếp trên NumPy array.
 
-> **Cách học gợi ý:** Đọc từng mục, gõ lại ví dụ và làm bài tập nhỏ vào [`04-indexing.py`](file:///D:/machine-learning/01-numpy/01-fundamentals/04-indexing.py), chạy kiểm tra bằng:
+> **Cách học gợi ý:** Đọc từng mục, gõ lại ví dụ và làm bài tập nhỏ vào [`01-indexing.py`](file:///D:/machine-learning/01-numpy/02-indexing-and-slicing/01-indexing.py), chạy kiểm tra bằng:
 >
 > ```powershell
-> .\01-numpy\.venv\Scripts\python.exe .\01-numpy\01-fundamentals\04-indexing.py
+> .\01-numpy\.venv\Scripts\python.exe .\01-numpy\02-indexing-and-slicing\01-indexing.py
 > ```
 
 ---
@@ -259,7 +259,7 @@ print(matrix[[0, 2], [1, 2]])          # Lấy (0,1)=1 và (2,2)=8 -> [1 8]
 
 **Mục tiêu:** Tự kiểm tra toàn bộ 7 nội dung trên qua một bộ bài tập tổng hợp.
 
-### Bài tập tổng hợp (làm trong `04-indexing.py`)
+### Bài tập tổng hợp (làm trong `01-indexing.py`)
 
 1. **1D & Negative Indexing:**
    - Tạo mảng `data = np.array([15, 22, 8, 41, 33, 19, 50])`.
