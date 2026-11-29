@@ -8,7 +8,7 @@ Kho lưu trữ tài liệu và bài tập thực hành lộ trình học **Machi
 | --- | --- | --- | --- |
 | 01 | [`01-numpy/`](./01-numpy/) | `numpy` | Fundamentals, Indexing & Slicing, Array Operations, Shape Manipulation, Aggregation, Broadcasting, Linear Algebra |
 | 02 | [`02-pandas/`](./02-pandas/) | `pandas` | Series, DataFrame, Data Cleaning, Data Filtering |
-| 03 | [`03-matplotlib/`](./03-matplotlib/) | `matplotlib` | Basic Plots, Customization |
+| 03 | [`03-matplotlib/`](./03-matplotlib/) | `matplotlib` | Basic Plots, Customization, Chart Types |
 | 04 | [`04-scikit-learn/`](./04-scikit-learn/) | `scikit-learn` | Preprocessing, Supervised Learning, Unsupervised Learning, Model Evaluation |
 
 ```text
@@ -31,6 +31,7 @@ machine-learning/
 ├── 03-matplotlib/
 │   ├── 01-basic-plots/
 │   ├── 02-customization/
+│   ├── 03-chart-types/
 │   └── README.md
 ├── 04-scikit-learn/
 │   ├── 01-preprocessing/
